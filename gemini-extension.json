@@ -1,0 +1,10 @@
+{
+  "name": "stackwatch",
+  "version": "1.0.0",
+  "description": "Flags when a CVE is actually exploitable in your code. ISO 27001 certified, GDPR, EU-hosted.",
+  "mcpServers": {
+    "stackwatch": {
+      "httpUrl": "https://api.stackwatch.de/mcp"
+    }
+  }
+}

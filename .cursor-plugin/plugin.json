@@ -1,0 +1,9 @@
+{
+  "name": "stackwatch",
+  "displayName": "Stackwatch",
+  "description": "Flags when a CVE is actually exploitable in your code. ISO 27001 certified, GDPR, EU-hosted.",
+  "version": "1.0.0",
+  "author": { "name": "Riddle Technologies AG", "email": "hallo@stackwatch.de" },
+  "homepage": "https://stackwatch.de/en/mcp",
+  "license": "MIT"
+}

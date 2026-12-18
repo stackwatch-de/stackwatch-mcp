@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "stackwatch": { "url": "https://api.stackwatch.de/mcp" }
+  }
+}
